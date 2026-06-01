@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shikha Kataria, PMP — Senior Project Manager</title>
+
+<!-- SEO -->
+<meta name="description" content="Senior Project Manager with 15+ years leading digital transformation, systems implementation, and PMO programs across Canada. PMP certified. Open to remote and hybrid roles." />
+<meta name="keywords" content="Shikha Kataria, Senior Project Manager, PMP, Digital Transformation, Systems Implementation, PMO, Change Management, Vancouver, Canada" />
+<meta name="author" content="Shikha Kataria" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph (controls how the link looks when shared on LinkedIn, Slack, etc.) -->
+<meta property="og:title" content="Shikha Kataria, PMP — Senior Project Manager" />
+<meta property="og:description" content="15+ years leading digital transformation, systems implementation, and PMO programs. Open to Senior PM and Program Manager roles in Canada and the US." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://shikhakataria.netlify.app" />
+
+<!-- Twitter/X card -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Shikha Kataria, PMP — Senior Project Manager" />
+<meta name="twitter:description" content="15+ years leading digital transformation, systems implementation, and PMO programs across Canada." />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --warm-cream: #fdf8f3;
+    --warm-tan: #f0e6d6;
+    --dusty-rose: #c9816a;
+    --terracotta: #b5603f;
+    --deep-teal: #2d6366;
+    --soft-teal: #4a8a8d;
+    --dark-text: #2c2c2c;
+    --mid-text: #5a5a5a;
+    --light-text: #8a8a8a;
+    --white: #ffffff;
+    --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    --shadow-hover: 0 8px 36px rgba(0,0,0,0.14);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--warm-cream);
+    color: var(--dark-text);
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(253,248,243,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--warm-tan);
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 3rem;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; font-weight: 600;
+    color: var(--deep-teal);
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; font-size: 0.875rem; font-weight: 500;
+    color: var(--mid-text); transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--terracotta); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    background: linear-gradient(135deg, var(--warm-cream) 0%, var(--warm-tan) 60%, #e8d5c0 100%);
+    padding: 8rem 3rem 4rem;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: -10%; right: -5%;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(201,129,106,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: -10%; left: 10%;
+    width: 350px; height: 350px;
+    background: radial-gradient(circle, rgba(45,99,102,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    max-width: 900px; margin: 0 auto; position: relative; z-index: 1;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: var(--deep-teal); color: var(--white);
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 0.35rem 1rem; border-radius: 20px;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700; line-height: 1.1;
+    color: var(--dark-text);
+    margin-bottom: 0.5rem;
+  }
+  .hero h1 span { color: var(--terracotta); }
+  .hero-subtitle {
+    font-size: 1.2rem; color: var(--soft-teal);
+    font-weight: 500; margin-bottom: 1.5rem;
+    letter-spacing: 0.02em;
+  }
+  .hero p {
+    font-size: 1.05rem; color: var(--mid-text);
+    max-width: 640px; margin-bottom: 2.5rem; line-height: 1.8;
+  }
+  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--terracotta); color: var(--white);
+    padding: 0.85rem 2rem; border-radius: 8px;
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    transition: all 0.2s; box-shadow: 0 4px 16px rgba(181,96,63,0.3);
+  }
+  .btn-primary:hover {
+    background: var(--dusty-rose);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(181,96,63,0.35);
+  }
+  .btn-secondary {
+    background: transparent; color: var(--deep-teal);
+    padding: 0.85rem 2rem; border-radius: 8px;
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    border: 2px solid var(--deep-teal); transition: all 0.2s;
+  }
+  .btn-secondary:hover {
+    background: var(--deep-teal); color: var(--white);
+    transform: translateY(-2px);
+  }
+  .hero-stats {
+    display: flex; gap: 3rem; margin-top: 3rem; flex-wrap: wrap;
+  }
+  .stat { text-align: left; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; font-weight: 700; color: var(--deep-teal);
+    line-height: 1;
+  }
+  .stat-label { font-size: 0.8rem; color: var(--light-text); margin-top: 0.25rem; font-weight: 500; }
+
+  /* SECTIONS */
+  section { padding: 5rem 3rem; }
+  .section-inner { max-width: 900px; margin: 0 auto; }
+  .section-tag {
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--terracotta);
+    margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 600; color: var(--dark-text);
+    margin-bottom: 1rem;
+  }
+  .section-lead {
+    font-size: 1.05rem; color: var(--mid-text);
+    max-width: 620px; line-height: 1.8; margin-bottom: 3rem;
+  }
+
+  /* EXPERIENCE */
+  #experience { background: var(--white); }
+  .timeline { position: relative; }
+  .timeline::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(to bottom, var(--terracotta), var(--soft-teal));
+    border-radius: 2px;
+  }
+  .timeline-item {
+    padding-left: 2.5rem; margin-bottom: 3rem; position: relative;
+  }
+  .timeline-dot {
+    position: absolute; left: -6px; top: 6px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--terracotta); border: 3px solid var(--white);
+    box-shadow: 0 0 0 2px var(--terracotta);
+  }
+  .timeline-date {
+    font-size: 0.8rem; font-weight: 600; color: var(--soft-teal);
+    text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.4rem;
+  }
+  .timeline-role {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem; font-weight: 600; color: var(--dark-text);
+  }
+  .timeline-company {
+    font-size: 0.95rem; color: var(--terracotta); font-weight: 500;
+    margin-bottom: 0.75rem;
+  }
+  .timeline-desc {
+    font-size: 0.95rem; color: var(--mid-text); line-height: 1.8;
+  }
+  .timeline-highlights {
+    margin-top: 0.75rem; list-style: none;
+  }
+  .timeline-highlights li {
+    font-size: 0.9rem; color: var(--mid-text);
+    padding: 0.3rem 0 0.3rem 1.25rem;
+    position: relative; line-height: 1.6;
+  }
+  .timeline-highlights li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--terracotta); font-weight: 700;
+  }
+
+  /* SKILLS */
+  #skills { background: var(--warm-cream); }
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .skill-card {
+    background: var(--white); border-radius: 12px;
+    padding: 1.75rem; border: 1px solid var(--warm-tan);
+    box-shadow: var(--shadow); transition: all 0.25s;
+  }
+  .skill-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-3px);
+    border-color: var(--dusty-rose);
+  }
+  .skill-icon {
+    font-size: 1.6rem; margin-bottom: 0.75rem;
+  }
+  .skill-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem; font-weight: 600; color: var(--deep-teal);
+    margin-bottom: 0.5rem;
+  }
+  .skill-card p {
+    font-size: 0.875rem; color: var(--mid-text); line-height: 1.6;
+  }
+
+  .tools-section { margin-top: 3rem; }
+  .tools-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; color: var(--dark-text); margin-bottom: 1rem;
+  }
+  .tools-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tool-tag {
+    background: var(--warm-tan); color: var(--deep-teal);
+    padding: 0.35rem 0.9rem; border-radius: 20px;
+    font-size: 0.82rem; font-weight: 500;
+  }
+
+  /* CERTIFICATIONS */
+  #certifications { background: var(--white); }
+  .cert-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .cert-card {
+    background: linear-gradient(135deg, var(--warm-cream), var(--warm-tan));
+    border-radius: 12px; padding: 2rem;
+    border: 1px solid var(--warm-tan);
+    position: relative; overflow: hidden;
+  }
+  .cert-card::after {
+    content: '✦';
+    position: absolute; right: 1.5rem; bottom: 1rem;
+    font-size: 3rem; color: rgba(181,96,63,0.1);
+    line-height: 1;
+  }
+  .cert-badge {
+    display: inline-block;
+    background: var(--deep-teal); color: var(--white);
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0.25rem 0.75rem;
+    border-radius: 20px; margin-bottom: 0.75rem;
+  }
+  .cert-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; color: var(--dark-text); margin-bottom: 0.35rem;
+  }
+  .cert-card p { font-size: 0.85rem; color: var(--mid-text); }
+  .cert-year {
+    font-size: 0.8rem; font-weight: 600; color: var(--terracotta);
+    margin-top: 0.5rem;
+  }
+
+  /* CONTACT */
+  #contact {
+    background: linear-gradient(135deg, var(--deep-teal), #1e4a4d);
+    color: var(--white);
+  }
+  #contact .section-tag { color: var(--dusty-rose); }
+  #contact .section-title { color: var(--white); }
+  #contact .section-lead { color: rgba(255,255,255,0.75); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;
+    align-items: start;
+  }
+  @media (max-width: 640px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { gap: 1rem; }
+    .hero { padding: 7rem 1.5rem 3rem; }
+    section { padding: 4rem 1.5rem; }
+  }
+  .contact-links { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-link {
+    display: flex; align-items: center; gap: 1rem;
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    font-size: 0.95rem; padding: 1rem 1.25rem;
+    background: rgba(255,255,255,0.08); border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s;
+  }
+  .contact-link:hover {
+    background: rgba(255,255,255,0.15); color: var(--white);
+    transform: translateX(4px);
+  }
+  .contact-link-icon { font-size: 1.2rem; flex-shrink: 0; }
+  .contact-note {
+    font-size: 0.95rem; color: rgba(255,255,255,0.7); line-height: 1.8;
+  }
+  .contact-note strong { color: var(--white); }
+  .availability-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(255,255,255,0.12); color: var(--white);
+    padding: 0.5rem 1.1rem; border-radius: 20px;
+    font-size: 0.85rem; font-weight: 500; margin-top: 1.25rem;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .availability-dot {
+    width: 8px; height: 8px; background: #6fcf97; border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  footer {
+    background: #1a3538; color: rgba(255,255,255,0.4);
+    text-align: center; padding: 1.5rem;
+    font-size: 0.8rem;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Shikha Kataria</a>
+  <ul class="nav-links">
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-tag">Open to New Opportunities</span>
+    <h1>Shikha <span>Kataria</span>, PMP</h1>
+    <p class="hero-subtitle">Senior Project Manager · Digital Transformation · Business Strategy</p>
+    <p>
+      I lead complex, cross-functional programs that create measurable business value — from enterprise ERP discovery and corporate restructurings to ITSM redesign and digital workplace transformation. 15+ years turning ambitious initiatives into delivered outcomes.
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+      <a href="https://www.linkedin.com/in/shikhakataria" target="_blank" class="btn-secondary">View LinkedIn</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Years of experience</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$M+</div>
+        <div class="stat-label">Value delivered</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Audit compliance achieved</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">40%</div>
+        <div class="stat-label">Email traffic reduction (intranet launch)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-tag">Work History</div>
+    <h2 class="section-title">Experience</h2>
+    <p class="section-lead">A track record of delivering complex, high-stakes programs on time — across industries ranging from skincare and shipping to retail.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Aug 2021 – Present</div>
+        <div class="timeline-role">Senior Project Manager</div>
+        <div class="timeline-company">Eminence Organics Skin Care · Vancouver, BC</div>
+        <div class="timeline-desc">Lead a portfolio of high-impact digital transformation and business initiatives under the Chief Administrative Officer, collaborating with executives across Finance, Legal, IT, and Supply Chain.</div>
+        <ul class="timeline-highlights">
+          <li>Delivered a corporate restructuring across multiple legal entities, generating multi-million-dollar tax efficiencies and reducing liability risk — on time, with full cross-functional coordination.</li>
+          <li>Managed enterprise-wide ERP discovery: ran end-to-end RFP process with 15+ vendors, facilitated structured evaluation workshops, led business case development and contract negotiation.</li>
+          <li>Led end-to-end delivery of a company-wide SharePoint intranet, consolidating document management, KPI dashboards, and internal communications into a single platform — reducing internal email traffic by 40% and improving cross-team alignment.</li>
+          <li>Leading ITSM transformation: assessed Jira gaps, designed future-state workflows, evaluating alternative platforms against defined business requirements.</li>
+          <li>Rolled out Clockify time-tracking across 3+ departments, achieving ~80% user adoption and improving resource utilization visibility.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background: var(--soft-teal); box-shadow: 0 0 0 2px var(--soft-teal);"></div>
+        <div class="timeline-date">Nov 2016 – Aug 2021</div>
+        <div class="timeline-role">Project Manager / Business Analyst</div>
+        <div class="timeline-company">Seaspan ULC · Vancouver, BC</div>
+        <div class="timeline-desc">Managed end-to-end technology and compliance system projects for the HSEQ department, reporting to the Director of HSEQ. Oversaw multi-year portfolios covering scope, budgets, change management, and executive reporting.</div>
+        <ul class="timeline-highlights">
+          <li>Orchestrated HSEQ business process migration to Intelex — 100% on time & on budget, 30% reduction in process execution time.</li>
+          <li>Achieved 100% compliance across OHSAS 18001 & ISO 14001 audits through custom BI reporting — commended by auditors.</li>
+          <li>Led Intelex implementation for safety incidents, quality non-conformances, and audit workflows, improving compliance tracking across the organization.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background: var(--dusty-rose); box-shadow: 0 0 0 2px var(--dusty-rose);"></div>
+        <div class="timeline-date">Sep 2015 – Jun 2016</div>
+        <div class="timeline-role">Business Analyst – Ecommerce</div>
+        <div class="timeline-company">Best Buy Canada · Burnaby, BC</div>
+        <div class="timeline-desc">Enhanced the e-commerce platform in collaboration with merchandising managers.</div>
+        <ul class="timeline-highlights">
+          <li>Reduced new product line onboarding time by 25% through workflow optimization and automation.</li>
+          <li>Conducted user research contributing to a 15% increase in customer satisfaction.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-tag">Capabilities</div>
+    <h2 class="section-title">Skills & Expertise</h2>
+    <p class="section-lead">I bring together strategic thinking, structured delivery, and people-first leadership to get complex programs across the finish line.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">🗺️</div>
+        <h3>Program Leadership</h3>
+        <p>Managing multi-year, multi-stakeholder portfolios from initiation through close — on scope, on time, on budget.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔄</div>
+        <h3>Change Management</h3>
+        <p>Driving organizational adoption of new systems and processes with structured communication, training, and stakeholder alignment.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🏢</div>
+        <h3>Digital Transformation</h3>
+        <p>Leading ERP discovery, ITSM redesign, intranet launches, and compliance system implementations enterprise-wide.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🤝</div>
+        <h3>Executive Stakeholder Management</h3>
+        <p>Building trusted relationships with C-suite, Finance, Legal, and IT leaders to align decisions and keep programs on track.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>Vendor Management & RFP</h3>
+        <p>Managing competitive RFP processes, structuring evaluation frameworks, and leading contract negotiations with technology vendors.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⚖️</div>
+        <h3>Risk & Compliance</h3>
+        <p>Proactive risk identification and mitigation, with direct experience achieving 100% audit compliance under OHSAS 18001 and ISO 14001.</p>
+      </div>
+    </div>
+
+    <div class="tools-section">
+      <h3>Tools & Methods</h3>
+      <div class="tools-tags">
+        <span class="tool-tag">JIRA</span>
+        <span class="tool-tag">SharePoint</span>
+        <span class="tool-tag">MS Project</span>
+        <span class="tool-tag">MS Visio</span>
+        <span class="tool-tag">Lucid Charts</span>
+        <span class="tool-tag">Asana</span>
+        <span class="tool-tag">PMP</span>
+        <span class="tool-tag">SAFe Agile</span>
+        <span class="tool-tag">Waterfall</span>
+        <span class="tool-tag">Hybrid Delivery</span>
+        <span class="tool-tag">Business Intelligence</span>
+        <span class="tool-tag">ERP Discovery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-tag">Credentials</div>
+    <h2 class="section-title">Certifications & Education</h2>
+    <p class="section-lead">Formally trained and certified across project management and agile delivery frameworks.</p>
+
+    <div class="cert-grid">
+      <div class="cert-card">
+        <span class="cert-badge">PMI Certified</span>
+        <h3>Project Management Professional (PMP)</h3>
+        <p>PMI Institute · Credential ID #3007341</p>
+        <p class="cert-year">May 2021</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge">Scaled Agile</span>
+        <h3>SAFe Agilist</h3>
+        <p>Scaled Agile, Inc. · Credential ID #51221112-6500</p>
+        <p class="cert-year">May 2021</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge">Agile</span>
+        <h3>Scrum Certification</h3>
+        <p>Scrum Alliance</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge">Education</span>
+        <h3>Bachelor of Technology, Computer Science</h3>
+        <p>Kurukshetra University</p>
+        <p class="cert-year">May 2009</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-tag">Let's Connect</div>
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-lead">I'm actively exploring Senior Project Manager and Program Manager opportunities in Canada and the US — remote or hybrid. If you think there's a fit, I'd love to talk.</p>
+
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/shikhakataria" target="_blank" class="contact-link">
+          <span class="contact-link-icon">🔗</span>
+          linkedin.com/in/shikhakataria
+        </a>
+        <a href="#" class="contact-link">
+          <span class="contact-link-icon">📍</span>
+          Vancouver, BC · Open to Remote & Hybrid
+        </a>
+      </div>
+      <div>
+        <p class="contact-note">
+          <strong>What I'm looking for:</strong><br /><br />
+          Senior Project Manager or Program Manager roles in Canada or the US. I'm particularly drawn to business transformation, operations, and strategic program delivery — though I'm comfortable in IT-adjacent roles too.
+        </p>
+        <div class="availability-badge">
+          <div class="availability-dot"></div>
+          Available immediately
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Shikha Kataria · Vancouver, BC · Built with care
+</footer>
+
+</body>
+</html>
